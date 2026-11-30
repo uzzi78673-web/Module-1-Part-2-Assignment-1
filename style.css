@@ -163,3 +163,20 @@ textarea{
       margin : 12px 0;
       padding : 8px 0;
 }
+ .page-wrapper {
+      position: relative;
+      min-height: 100vh;
+      overflow: hidden;
+}
+.bg-blur {
+     position: fixed; 
+     inset: 0;
+     background-image: map.png;
+     background-size: cover;
+     background-position: center; 
+     background-repeat: no-repeat;
+     filter: blur (12px);
+     transform: scale (1.08);
+     z-index: -1;
+}
+      
