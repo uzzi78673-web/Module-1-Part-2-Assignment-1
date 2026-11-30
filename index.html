@@ -1,17 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Module 1 Part 2 Assessment 1</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pine City Zoo</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Module 1 Part 2 Assessment 1</h1>
-    </header>
-    <main>
-        <!-- Add your content here -->
-    </main>
+  <header class="top-bar">
+    <h1>Pine City Zoo</h1>
+    <p>Explore. Learn. Protect.</p>
+  </header>
+
+  <nav class="nav-bar" aria-label="Main navigation">
+    <a href="#animals">Animals</a>
+    <a href="#map">Zoo Map</a>
+    <a href="#visit">Plan Your Visit</a>
+  </nav>
+
+  <main>
+    <section class="welcome">
+      <p class="eyebrow">Welcome to Pine City</p>
+      <h2>A wild day awaits!</h2>
+      <p>Meet amazing animals, discover their habitats, and enjoy a fun day outdoors.</p>
+      <a class="button" href="#visit">Plan your visit</a>
+    </section>
+
+    <section id="animals" class="content-section">
+      <h2>Meet our residents</h2>
+      <div class="card-grid">
+        <article class="animal-card">
+          <div class="animal-icon" aria-hidden="true">🦁</div>
+          <h3>Lions</h3>
+          <p>Visit the pride and learn how these remarkable big cats live.</p>
+        </article>
+        <article class="animal-card">
+          <div class="animal-icon" aria-hidden="true">🐘</div>
+          <h3>Elephants</h3>
+          <p>Discover the social lives and incredible memories of elephants.</p>
+        </article>
+        <article class="animal-card">
+          <div class="animal-icon" aria-hidden="true">🦒</div>
+          <h3>Giraffes</h3>
+          <p>Look up to meet our gentle, long-necked browsers.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="map" class="info-panel">
+      <div>
+        <p class="eyebrow">Make the most of your day</p>
+        <h2>Find your way around</h2>
+        <p>Pick up a map at the entrance and ask our team about feeding times and keeper talks.</p>
+      </div>
+      <span class="map-icon" aria-hidden="true">🗺️</span>
+    </section>
+
+    <section id="visit" class="content-section visit-section">
+      <h2>Plan your visit</h2>
+      <p><strong>Opening hours:</strong> Every day, 9:00 AM–5:00 PM</p>
+      <p><strong>Location:</strong> 123 Forest Lane, Pine City</p>
+      <p>Please respect the animals, stay on marked paths, and take your rubbish with you.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Pine City Zoo · Caring for wildlife and wild places</p>
+  </footer>
 </body>
 </html>
