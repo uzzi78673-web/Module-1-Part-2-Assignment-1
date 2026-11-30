@@ -68,8 +68,12 @@ body{
 }
 #main{
     margin-top: 119px;
-    background: url('images/map-blur.png');
-    background-repeat: repeat-y;
+    min-height: 100vh;
+    background-image: url('images/map-blur.png');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 
 #content{
