@@ -72,7 +72,16 @@ body{
     background: url('images/map-blur.png');
     background-repeat: repeat-y;
 }
-
+a.info-box{
+      text-decoration : none;
+      background      : rgba(255 ,225, 55, .8);
+      width           : 90%;
+      height          : 90px;
+      display         : block;
+      margin          : auto;
+      margin-top      : 12px;
+      padding         : 1px; 
+}
 #content{
     padding-top: 1px;
     padding-bottom: 50px;
