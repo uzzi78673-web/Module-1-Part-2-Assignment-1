@@ -175,3 +175,16 @@ a.info-box{
      </tr>
 
 </table>
+img.info-box-weather-icon{
+     height : 30px;
+     width  : 30px;
+     margin : 10px;
+     float  :left; 
+}
+
+h1.info-box-weather-icon{
+     font-size  : 65px;
+     font-weight: 200;
+     padding    : 0;
+     margin     : 0;
+}
