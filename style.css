@@ -1,126 +1,24 @@
-* {
-  box-sizing: border-box;
+
+body{
+     padding    : 0;
+     margin     : 0;
+     font-family: Helvetica;
 }
 
-html,
-body {
-  width: 100%;
-  min-height: 100%;
-  margin: 0;
+#header{
+      position: fixed;
+      top     : 0;
+      left    : 0;
+      z-index : 500;
+      width   :100%;
+      height  :80px;
+      background-image  : url('images/wood-bg.png');
+      background-repeat: repeat-x;
 }
 
-body {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
-  font-family: Arial, Helvetica, sans-serif;
-  background: #d7e5d2;
-}
-
-.header {
-  height: 52px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background:
-    linear-gradient(#0002, #0002),
-    repeating-linear-gradient(
-      0deg,
-      #d9c09b 0,
-      #d9c09b 4px,
-      #c7a982 5px,
-      #c7a982 7px
-    );
-}
-
-.header h1 {
-  margin: 0;
-  color: #f06413;
-  font-size: clamp(22px, 7vw, 30px);
-  font-weight: 900;
-  text-shadow: 1px 2px 1px #79340f;
-}
-
-.header span {
-  font-size: 27px;
-}
-
-.top-nav,
-.bottom-nav {
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-  background: #00551c;
-}
-
-.top-nav {
-  height: 27px;
-}
-
-.top-nav a,
-.bottom-nav a {
-  color: #fff;
-  font-weight: bold;
-  font-size: 11px;
-  text-decoration: none;
-}
-
-.top-nav a:hover,
-.bottom-nav a:hover {
-  color: #f8d348;
-}
-
-.map {
-  position: relative;
-  flex: 1;
-  min-height: 350px;
-  overflow: hidden;
-  background: #9dbd8b;
-}
-
-.map img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  min-height: 350px;
-  object-fit: cover;
-  object-position: center;
-}
-
-.play-button {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 61px;
-  height: 61px;
-  transform: translate(-50%, -50%);
-  border: 0;
-  border-radius: 50%;
-  background: #fa674f;
-  color: white;
-  font-size: 25px;
-  cursor: pointer;
-  opacity: 0.94;
-}
-
-.play-button span {
-  display: inline-block;
-  margin-left: 4px;
-}
-
-.bottom-nav {
-  min-height: 25px;
-  background: #003b13;
-}
-
-.bottom-nav a {
-  color: #aaa;
-  font-size: 10px;
-}
-
-@media (min-width: 600px) {
-  .map {
-    width: min(100%, 420px);
-    margin: 0 auto;
-  }
+#header img{
+      display: block;
+      margin : auto;
+      height : 70%;
+      padding-top: 15px; 
 }
