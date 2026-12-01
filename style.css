@@ -1,7 +1,15 @@
 body{
      padding    : 0;
      margin     : 0;
-     font-family: Helvetica;
+    width: 100%;
+    min-height: 100%;
+    font-family: Helvetica;
+
+    background-image: url('images/map-blur.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
 }
 
 #header{
